@@ -1,0 +1,104 @@
+{
+  "lab-a": [
+    {
+      "id": "q1",
+      "text": {
+        "fr": "Dans quel type de service l'infrastructure et le code sont à la charge du fournisseur, et seules la configuration et la logique sont à la charge du client ?",
+        "en": "What service type is the one where all infrastructure and coding is the responsibility of the vendor and just some configuration, logic and reference data is the responsibility of the customer?",
+        "he": "איזה סוג שירות הוא כזה שבו כל התשתית והקידוד הם באחריות הספק ורק קונפיגורציה, לוגיקה ונתוני ייחוס מסוימים הם באחריות הלקוח?"
+      },
+      "options": ["PaaS", "SaaS", "IaaS", "FaaS"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q2",
+      "text": {
+        "fr": "Dans quel type de service le client est-il responsable de l'intégralité du centre de données et du réseau ?",
+        "en": "What service type has the customer responsible for the entire data center and network?",
+        "he": "איזה סוג שירות מחייב את הלקוח להיות אחראי על כל מרכז הנתונים והרשת?"
+      },
+      "options": ["IaaS", "PaaS", "CaaS", "On-Premise"],
+      "correctIndex": 3
+    },
+    {
+      "id": "q3",
+      "text": {
+        "fr": "Dans quel type de service le client écrit-il toute la logique applicative sans se soucier du runtime ou du réseau ?",
+        "en": "What service type has the customer responsible for writing the entire application logic and configuration and not worry about the underlying runtime and networking?",
+        "he": "איזה סוג שירות מחייב את הלקוח להיות אחראי על כתיבת כל לוגיקת האפליקציה והקונפיגורציה מבלי לדאוג לזמן הריצה (runtime) והרשת שמתחת?"
+      },
+      "options": ["IaaS", "PaaS", "CaaS", "On-Premise"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q4",
+      "text": {
+        "fr": "Quel est le coût minimum pour un environnement tolérant aux pannes pouvant être interrompu à tout moment ?",
+        "en": "What is the minimum cost we can choose for an environment which is failure proof and can be interrupted at any time without causing functional failure?",
+        "he": "מהי העלות המינימלית שנוכל לבחור עבור סביבה עמידה בתקלות שניתן להפסיק בכל עת מבלי לגרום לכשל תפקודי?"
+      },
+      "options": ["Spot Instances", "Simple On Demand", "Reservation for 3 years", "Burst Savings Plan"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q5",
+      "text": {
+        "fr": "Laquelle de ces considérations ne fait PAS partie du 'Well Architected Framework' ?",
+        "en": "Which one of the below considerations is NOT part of the Well Architected Framework?",
+        "he": "איזו מהשיקולים הבאים אינה חלק מה-Well Architected Framework?"
+      },
+      "options": ["Security", "Performance", "Cost", "Fast deployment"],
+      "correctIndex": 3
+    },
+    {
+      "id": "q6",
+      "text": {
+        "fr": "Le système actuel ne peut fonctionner que sur une seule machine, nous multiplions donc ses ressources (CPU, RAM, IOPS) par 4. Quel type de scaling utilisons-nous ?",
+        "en": "The current system can only work on 1 machine, so we choose to multiply the CPU, RAM, IOPS and Storage of that machine by 4. Which type of scaling are we using?",
+        "he": "המערכת הנוכחית יכולה לעבוד רק על מכונה אחת, ולכן בחרנו להכפיל את ה-CPU, RAM, IOPS והאחסון של אותה מכונה פי 4. באיזה סוג של scaling אנחנו משתמשים?"
+      },
+      "options": ["Horizontal", "Diagonal", "Vertical", "None of the above"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q7",
+      "text": {
+        "fr": "Pour augmenter la capacité d'un service de conteneurs, nous augmentons les ressources de chaque conteneur ET leur nombre. Quel type de scaling utilisons-nous ?",
+        "en": "Our service is working with containers. In order to increase the capacity of the service, we increase the resources of each container and increase the number of containers. Which type of scaling are we using?",
+        "he": "השירות שלנו עובד עם קונטיינרים. כדי להגדיל את קיבולת השירות, אנו מגדילים את המשאבים של כל קונטיינר ומגדילים את מספר הקונטיינרים. באיזה סוג של scaling אנחנו משתמשים?"
+      },
+      "options": ["Horizontal", "Diagonal", "Vertical", "Both A and C are correct"],
+      "correctIndex": 3
+    },
+    {
+      "id": "q8",
+      "text": {
+        "fr": "L'observabilité nous permettra de comprendre :",
+        "en": "Observability will allow us to understand:",
+        "he": "אובזרבביליטי (Observability) תאפשר לנו להבין:"
+      },
+      "options": ["Service availability", "KPIs", "Environment Issues", "IP Traffic", "A + B + C", "E + D"],
+      "correctIndex": 4
+    },
+    {
+      "id": "q9",
+      "text": {
+        "fr": "Dans le 'Well Architected Framework', que doit accomplir un outil d'observabilité ?",
+        "en": "In the Well Architected Framework, what must an Observability Tool achieve?",
+        "he": "ב-Well Architected Framework, מה חייב כלי אובזרבביליטי להשיג?"
+      },
+      "options": ["Display Dashboards", "Monitor availability/KPIs", "Allow taking action on issues", "Monitor costs", "F + (Dashboards, KPIs, Costs, etc.)"],
+      "correctIndex": 4
+    },
+    {
+      "id": "q10",
+      "text": {
+        "fr": "En tant que membre d'une équipe Developer ou DevOps, je dois être conscient de :",
+        "en": "As developer or devops team member, I must be aware of:",
+        "he": "כמפתח או כחבר צוות devops, עלי להיות מודע ל:"
+      },
+      "options": ["Security & Costs", "Ops, Security, Reliability, Performance", "Costs, Ops, Security, Reliability, Performance", "Security & Reliability"],
+      "correctIndex": 2
+    }
+  ]
+}

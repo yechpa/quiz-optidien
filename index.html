@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Training Quiz</title>
+    <style>
+        :root { --primary: #232f3e; --aws-orange: #ff9900; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; color: var(--primary); }
+        .card { background: white; max-width: 600px; margin: 50px auto; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .hidden { display: none; }
+        .rtl { direction: rtl; text-align: right; }
+        input, select, button { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background: var(--aws-orange); border: none; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        button:hover { background: #e68a00; }
+        .option-item { display: block; padding: 10px; background: #f9f9f9; margin-bottom: 5px; border-radius: 4px; cursor: pointer; border: 1px solid transparent; }
+        .option-item:hover { border-color: var(--aws-orange); }
+    </style>
+</head>
+<body>
+
+    <div id="auth-screen" class="card">
+        <h2 id="txt-welcome">Bienvenue au Lab AWS</h2>
+        <input type="text" id="username" placeholder="Votre nom">
+        <input type="email" id="email" placeholder="Votre email">
+        <select id="lang-select" onchange="updateUILanguage()">
+            <option value="fr">Français</option>
+            <option value="en">English</option>
+            <option value="he">עברית</option>
+        </select>
+        <button onclick="startQuiz()" id="btn-start">Commencer</button>
+    </div>
+
+    <div id="quiz-screen" class="card hidden">
+        <div id="progress">Question <span id="current-idx">1</span> / <span id="total-idx">?</span></div>
+        <h3 id="question-text">Chargement de la question...</h3>
+        <div id="options-container"></div>
+        <button onclick="handleNext()" id="btn-next">Suivant</button>
+    </div>
+
+    <div id="result-screen" class="card hidden">
+        <h2 id="txt-finished">Félicitations !</h2>
+        <p id="score-display"></p>
+        <p id="txt-email-notif">Un email de confirmation a été envoyé à votre adresse.</p>
+        <button onclick="location.reload()">Recommencer</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
